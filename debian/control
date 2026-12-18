@@ -273,9 +273,12 @@ Architecture: all
 Priority: optional
 Depends: task-rockchip,
          task-rk3572-camera,
+         rknpu2-rk3572,
+         python3-rknnlite2,
          ${misc:Depends},
-Description: Rockchip vendor packages for RK3572
- This metapackage installs multimedia and camera support for RK3572.
+Description: Metapackages for common RK3572 vendor packages
+ This package provides prebuilt packages from Rockchip that
+ provides a more optimized user experience.
 
 Package: task-rk3576-camera
 Architecture: all
