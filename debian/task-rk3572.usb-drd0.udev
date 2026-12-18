@@ -1,0 +1,3 @@
+# Keep RK3572 DRD0 awake for the host's first USB reset.
+SUBSYSTEM=="platform", KERNEL=="24000000.usb", ACTION=="add|bind", DRIVER=="dwc3", \
+  TEST=="power/control", ATTR{power/control}="on"
