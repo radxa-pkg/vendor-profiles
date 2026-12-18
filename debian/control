@@ -273,7 +273,7 @@ Architecture: all
 Priority: optional
 Depends: task-rockchip,
          task-rk3572-camera,
-         rknpu2-rk3572,
+         rknpu2-rk3588,
          python3-rknnlite2,
          ${misc:Depends},
 Description: Metapackages for common RK3572 vendor packages
