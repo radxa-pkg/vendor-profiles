@@ -1,0 +1,2 @@
+execute_after_dh_installudev:
+	dh_installudev -ptask-rk3572 --name=usb-drd0 --priority=90

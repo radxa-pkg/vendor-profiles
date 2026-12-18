@@ -260,6 +260,23 @@ Description: Metapackages for common RK3566/8 vendor packages
  This package provides prebuilt packages from Rockchip that
  provides a more optimized user experience.
 
+Package: task-rk3572-camera
+Architecture: all
+Priority: optional
+Depends: camera-engine-rkaiq-rk3572,
+         ${misc:Depends},
+Description: Camera support for RK3572
+ This metapackage installs the Rockchip camera engine for RK3572.
+
+Package: task-rk3572
+Architecture: all
+Priority: optional
+Depends: task-rockchip,
+         task-rk3572-camera,
+         ${misc:Depends},
+Description: Rockchip vendor packages for RK3572
+ This metapackage installs multimedia and camera support for RK3572.
+
 Package: task-rk3576-camera
 Architecture: all
 Priority: optional
