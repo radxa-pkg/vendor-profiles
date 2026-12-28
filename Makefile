@@ -100,7 +100,7 @@ translate:
 distclean: clean
 
 .PHONY: clean
-clean: clean-deb clean-man 
+clean: clean-deb clean-man
 
 .PHONY: clean-deb
 clean-deb:
@@ -110,11 +110,17 @@ clean-deb:
 clean-man:
 	rm -rf $(MANS)
 
+.PHONY: clean-submodule
+clean-submodule:
+	git submodule deinit -f .
+	git submodule update --init
+
 #
 # Release
 #
 .PHONY: dch
 dch: debian/changelog
+	DEBEMAIL="dev@radxa.com" DEBFULLNAME='"Radxa Computer (Shenzhen) Co., Ltd."' \
 	gbp dch --ignore-branch --multimaint-merge --release --spawn-editor=never \
 	--git-log='--no-merges --perl-regexp --invert-grep --grep=^(chore:\stemplates\sgenerated)' \
 	--dch-opt=--upstream --commit --commit-msg="feat: release %(version)s"
