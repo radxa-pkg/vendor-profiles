@@ -1,3 +1,10 @@
+vendor-profiles (0.4.18) noble; urgency=medium
+
+  [ Xinming Chen ]
+  * feat: depend on rockchip-iqfiles-rk3572 in task-rk3572-camera
+
+ -- "Radxa Computer (Shenzhen) Co., Ltd." <dev@radxa.com>  Tue, 29 Dec 2026 10:25:54 +0000
+
 vendor-profiles (0.4.17) noble; urgency=medium
 
   [ Xinming Chen ]
