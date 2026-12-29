@@ -264,9 +264,11 @@ Package: task-rk3572-camera
 Architecture: all
 Priority: optional
 Depends: camera-engine-rkaiq-rk3572,
+         rockchip-iqfiles-rk3572,
          ${misc:Depends},
-Description: Camera support for RK3572
- This metapackage installs the Rockchip camera engine for RK3572.
+Description: Metapackages for RK3572 camera packages
+ This package provides prebuilt packages from Rockchip that
+ provides RK3572 camera support.
 
 Package: task-rk3572
 Architecture: all
